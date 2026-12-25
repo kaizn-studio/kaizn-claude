@@ -17,7 +17,7 @@ Edit your video in Kaizn by asking Claude. Claude can read the timeline and clip
 ## Where your data goes
 
 - The plugin talks only to the Kaizn app on this computer. It uses a local socket on macOS and a named pipe on Windows, each guarded by a fresh token every time Kaizn starts.
-- Your media and projects stay on your disk. A tool Claude calls may start a Kaizn feature that uses Kaizn's own service, such as a transcription. Kaizn's privacy policy covers those features.
+- Your media and projects stay on your disk. A tool Claude calls may start a Kaizn feature that uses Kaizn's own service, such as a transcription.
 - The plugin sends nothing to any other service.
 
 ## Support
