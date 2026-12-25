@@ -1,0 +1,24 @@
+{
+  "name": "kaizn",
+  "version": "0.1.1-alpha.15",
+  "description": "Edit your video in Kaizn by asking Claude.",
+  "author": {
+    "name": "Kaizn",
+    "url": "https://kaizn.studio"
+  },
+  "displayName": "Kaizn",
+  "homepage": "https://kaizn.studio",
+  "keywords": [
+    "video",
+    "video editing",
+    "editor",
+    "timeline"
+  ],
+  "icon": "./icon.png",
+  "network": {
+    "hosts": []
+  },
+  "mcpServers": [
+    "./server/kaizn.mcpb"
+  ]
+}
