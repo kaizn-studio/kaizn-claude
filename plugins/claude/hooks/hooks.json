@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" prompt || exit 0",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" prompt; exit 0",
             "timeout": 5
           }
         ]
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" stop || exit 0",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" stop; exit 0",
             "timeout": 5
           }
         ]
@@ -27,7 +27,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" stop-failure || exit 0",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" stop-failure; exit 0",
             "timeout": 5
           }
         ]
@@ -38,7 +38,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" interrupt || exit 0",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" interrupt; exit 0",
             "timeout": 5
           }
         ]
@@ -46,10 +46,11 @@
     ],
     "PostToolUse": [
       {
+        "matcher": "[Kk]aizn",
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" mark || exit 0",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/kaizn-turn.sh\" mark; exit 0",
             "timeout": 5
           }
         ]

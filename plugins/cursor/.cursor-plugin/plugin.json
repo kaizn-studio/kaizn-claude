@@ -1,0 +1,19 @@
+{
+  "name": "kaizn",
+  "version": "1.0.0",
+  "description": "Set up Kaizn, the video editor, so you can edit your video by asking Cursor.",
+  "displayName": "Kaizn",
+  "author": {
+    "name": "Kaizn"
+  },
+  "homepage": "https://kaizn.studio",
+  "repository": "https://github.com/kaizn-studio/kaizn-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "video editing",
+    "editor",
+    "timeline"
+  ],
+  "logo": "assets/icon.png"
+}

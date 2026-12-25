@@ -26,7 +26,7 @@ case "$1" in
     case "$tool" in
       *[Kk]aizn?[Bb]eta*) ;;
       *[Kk]aizn?[Dd]ev*) ;;
-      *timeline_hand_back) touch "$m.handed" ;;
+      *[Kk]aizn*timeline_hand_back) touch "$m.handed" ;;
       *[Kk]aizn*) touch "$m.used"; rm -f "$m.handed" ;;
     esac
     ;;

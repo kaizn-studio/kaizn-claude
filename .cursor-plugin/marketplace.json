@@ -1,0 +1,13 @@
+{
+  "name": "kaizn",
+  "owner": {
+    "name": "Kaizn"
+  },
+  "plugins": [
+    {
+      "name": "kaizn",
+      "source": "plugins/cursor",
+      "description": "Set up Kaizn, the video editor, so you can edit your video by asking Cursor."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: Validate
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      # Pinned, so a new release of theirs never turns this red by itself.
+      - run: npm install --global @anthropic-ai/claude-code@2.1.358 @openai/codex@0.180.0
+      - name: Claude reads its list and its plugin
+        run: |
+          claude plugin validate . --strict
+          claude plugin validate plugins/claude --profile directory --strict
+      - name: Codex installs its plugin whole, and gets no server
+        run: |
+          export CODEX_HOME="$RUNNER_TEMP/codex"
+          mkdir -p "$CODEX_HOME"
+          name=$(jq -r .name .agents/plugins/marketplace.json)
+          codex plugin marketplace add "$PWD"
+          codex plugin add "$name@$name"
+          diff -r plugins/codex "$CODEX_HOME/plugins/cache/$name/$name/"*
+          codex mcp list --json | jq -e 'length == 0'
+      - name: No symbolic link
+        run: test -z "$(git ls-files -s | grep ^120000)"

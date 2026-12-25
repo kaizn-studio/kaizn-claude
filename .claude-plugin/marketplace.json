@@ -1,12 +1,15 @@
 {
   "name": "kaizn",
   "description": "Kaizn, the video editor for everyone. Connect it to Claude.",
-  "owner": { "name": "Kaizn", "url": "https://kaizn.studio" },
+  "owner": {
+    "name": "Kaizn",
+    "url": "https://kaizn.studio"
+  },
   "plugins": [
     {
       "name": "kaizn",
       "displayName": "Kaizn",
-      "source": "./plugins/kaizn",
+      "source": "./plugins/claude",
       "description": "Edit your video in Kaizn by asking Claude.",
       "homepage": "https://kaizn.studio"
     }

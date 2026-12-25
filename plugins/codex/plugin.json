@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kaizn",
+  "version": "1.0.0",
+  "description": "Set up Kaizn, the video editor, so you can edit your video by asking ChatGPT or Codex.",
+  "author": {
+    "name": "Kaizn",
+    "url": "https://kaizn.studio"
+  },
+  "homepage": "https://kaizn.studio",
+  "repository": "https://github.com/kaizn-studio/kaizn-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "video editing",
+    "editor",
+    "timeline"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "Kaizn",
+        "shortDescription": "Set up the Kaizn video editor",
+        "longDescription": "Kaizn is a video editor for Mac and Windows. Once it is connected, ChatGPT and Codex can read the timeline you have open, look at frames, measure sound, and cut and move clips. This plugin holds the setup steps. The tools come from the Kaizn app on your computer.",
+        "developerName": "Kaizn",
+        "category": "Creativity",
+        "capabilities": [],
+        "websiteURL": "https://kaizn.studio",
+        "defaultPrompt": [
+          "Set up Kaizn on this computer"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
